@@ -23,7 +23,7 @@ fs.readdir(photosDir, async (err, files) => {
       `${fileName}.json`
     );
 
-      const metadata = await exifr.parse(filePath, {xmp: true});
+      const metadata = await exifr.parse(fs.readFileSync(filePath), {xmp: true});
       if (!metadata) {
         console.error("Error reading metadata:", filePath);
         continue;
