@@ -8,3 +8,4 @@ data/photos/*
 data/thumbnails/*
 data/cards/*
 src/scripts/**/*.js
+.ebird-api-token
